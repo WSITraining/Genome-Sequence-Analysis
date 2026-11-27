@@ -1,0 +1,74 @@
+---
+title: "Overview"
+format: html
+---
+
+# Module Title
+
+**Read alignment**
+
+# Authors
+
+This tutorial was written by Jacqui Keane, Thomas Keane, Vivek Iyer and Victoria Offord.
+
+# Duration
+
+3 hours
+
+# Key topics
+
+In this module, learners will look at:
+
+-   Read alignment theory and tools
+
+-   Challenges in alignment and quality assessment
+
+-   Data processing and scalability
+
+# Learning outcomes
+
+On completion of the tutorial, you can expect to be able to:
+
+-   Understand the background and theory of read alignment
+
+-   Perform read alignment using standard tools (BWA-MEM)
+
+-   Perform the following task and understand their effect on analysis results (e.g. Mark Duplicates)
+
+-   Visualise read alignments using IGV (Integrated Visualisation Tool)
+
+-   Merge the results from multiple alignments and understand when it is appropriate to perform a merge
+
+# Activities
+
+-   Lecture: 30 minutes
+
+-   Practical exercises: 2 hours
+
+-   Solutions: 30 minutes
+
+# Manual and practical execises
+
+[Module manual](module2_manual.qmd)
+
+[Exercises](module2_exercises.qmd)
+
+[Solutions to exercises](module2_solutions.qmd)
+
+# Lecture notes or scripts
+
+[Recording of the Read Alignment module from the 2022 NGS Asia Course, delivered by Thomas Keane.](https://www.youtube.com/watch?v=o6MefkXfL2A&list=PLfovZnX0TvKtCjKYWitzUN6f_PwdUHeSu&index=5)
+
+# Teaching guidance
+
+[Instructor notes](module2_instructor_notes.qmd)
+
+# Datasets
+
+We recommend that you follow the exercises using the course virtual machine.
+
+The datasets used in this exercise are stored on the virtual machine.
+
+# Platform Guidance
+
+[Guide](module2_platform_guidance.qmd)

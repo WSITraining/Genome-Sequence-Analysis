@@ -1,0 +1,90 @@
+---
+title: "Instructor's notes"
+format: html
+---
+
+## How to deliver the Linux for Bioinformatics module (by Jacqui Keane)
+
+**Prioritize Confidence Over Expertise:** The primary goal is to build the learners' confidence with the command line rather than making them experts. Success is measured by whether a beginner is willing to open a terminal window again after the session.
+
+**Focus on Foundational Concepts Early:** Spend the first hour or two covering "foundational" concepts like file structures, data hierarchy, and how to invoke commands, as these are essential for all subsequent genomics modules.
+
+**Keep Lectures Short and Prioritize Hands-on Time:** Limit introductory talks to 15–20 minutes. Because Linux is best learned by "doing," the majority of the session should be dedicated to practical, hands-on exercises.
+
+**Manage Mixed Abilities with "Core" and "Additional" Content:** To handle groups with varying experience levels, clearly distinguish between **core sections** (essential for the rest of the course) and **additional sections** (for advanced or fast learners). Ensure beginners know it is normal not to finish everything.
+
+**Reassure Learners and Mitigate Fear:** Many beginners fear they will "break the computer". Instructors must reassure them that they cannot break the system and that the command line is a tool they can master through repetition.
+
+**Discourage Copy-Pasting:** Encourage learners to **manually type commands** rather than copying and pasting from the manual. Typing helps them better process the commands they are using, even if it is a slower process.
+
+**Frame Mistakes as Learning Moments:** Normalize making mistakes on the command line. When demonstrating solutions, instructors should occasionally **deliberately introduce small errors** to show that even experts make mistakes and to model how to fix them.
+
+**Use Probing Questions Instead of Providing Answers:** When learners ask for help, avoid giving them the solution immediately. Instead, ask probing questions—such as "What does this command do?"—to encourage them to solve the problem themselves.
+
+**Build Commands Incrementally During Demonstrations:** When showing solutions, especially for complex piped commands, build them one step at a time. Ask learners to **predict the output** before running the command to check their understanding.
+
+**Incorporate Low-Stakes, Fun Assessments:** End the session with a fun, non-graded quiz (such as a **Kahoot quiz**). This allows learners to assess their own understanding and gives trainers a sense of how well the material was grasped without the pressure of formal grading.
+
+## Common hurdles encountered by course participants
+
+### **Technical Syntax and Typing Errors**
+
+-   **Case Sensitivity and Typos:** Beginners often struggle with the case-sensitive nature of Linux or make simple typographical errors.
+
+-   **Spacing Issues:** Mistakes frequently involve placing **spaces where they should not be** or omitting them when they are required.
+
+-   **Character Confusion:** A very common error is confusing the **lowercase letter "L" (l) with the number "1"**.
+
+-   **Copy-Pasting Artifacts:** When participants copy and paste commands from manuals, double dashes (`--`) can sometimes be converted into **em-dashes** (—), causing commands like `--help` to fail.
+
+### **Navigation and Conceptual Errors**
+
+-   **Path Confusion:** Learners often get stuck on the difference between **absolute and relative paths**.
+
+-   **Directory Shorthand:** Understanding the meaning of **`.` (current directory)** and **`..` (one level up)** is a frequent sticking point.
+
+-   **Misinterpreting "No Output":** Many beginners assume a command has failed if it provides no feedback (such as the `rm` command), not realising that in Linux, **no output often signifies success**.
+
+### **Command Usage and Workflow**
+
+-   **Passing Arguments:** Grasping how to correctly provide **options and arguments** to a command can be difficult for new users.
+
+-   **Redirects vs. Pipes:** Participants often confuse the functionality of **redirects (`>`) and pipes (`|`)**.
+
+-   **Getting "Stuck":** Learners frequently do not know how to exit interactive sessions, such as the `less` command, or how to stop a process using **`CTRL-C` or `q`**.
+
+## FAQs and common sticking points for students during the Linux for Bioinformatics module
+
+### **Navigation and Command-Line Basics**
+
+-   **"Where am I on the system?"** Students often lose track of their current location in the file hierarchy and need to be reminded to use the `pwd` command.
+
+-   **"What is the difference between an absolute and a relative path?"** Understanding how to point to files depending on their current directory is a major conceptual hurdle.
+
+-   **"What do `.` and `..` mean?"** The shorthand for the current directory and the parent directory is frequently confusing for beginners.
+
+-   **"How do I get out of this?"** Students often get "stuck" in interactive sessions like the `less` command or don't know how to stop a running process using **`q` or `CTRL-C`**.
+
+-   **"Is a lack of output a failure?"** Many beginners assume a command (like `rm`) has failed if it provides no feedback, not realising that **no output often signifies success** in Linux.
+
+### **Technical Syntax and Errors**
+
+-   **"Why isn't my command working?"** This is often due to **case sensitivity**, typographical errors, or incorrect spacing (either missing spaces or adding them where they shouldn't be).
+
+-   **"Is this a letter 'l' or the number '1'?"** Confusing the lowercase "L" with the number "1" is noted as one of the most common typing errors.
+
+-   **"Why did copy-pasting fail?"** Copying commands from manuals can convert double-dashes (`--`) into **em-dashes**, causing commands like `--help` to fail.
+
+-   **"What is the difference between a redirect (`>`) and a pipe (`|`)?"** Beginners struggle to distinguish between sending output to a file versus sending it to another command.
+
+### FAQs
+
+-   What about if I put a space in the file name or a directory name?
+
+-   How to specify the path of any directory and utilize tab completion?
+
+-   How to import data into a Linux environment?
+
+-   How to remember all the command flags (e.g., `-k`, `-n`, `-l`)?
+
+-   Can AI tools like Codex or Claude be used for Linux coding?
