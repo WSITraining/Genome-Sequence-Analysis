@@ -2,3 +2,5 @@
 title: "Datasets"
 format: html
 ---
+
+Datasets are stored [here](https://github.com/WSITraining/Genome-Sequence-Analysis/tree/main/course_modules/Introduction-to-linux).

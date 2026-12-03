@@ -367,5 +367,32 @@
   },
   "participants.qmd": {
     "participants.html": "a3c0c9aa"
+  },
+  "course_modules/Introduction-to-linux/data/advanced_bash.ipynb": {
+    "advanced_bash.html": "40594319"
+  },
+  "course_modules/Introduction-to-linux/data/Answers.ipynb": {
+    "Answers.html": "d6221b1e"
+  },
+  "course_modules/Introduction-to-linux/data/basic.ipynb": {
+    "basic.html": "41a9b99f"
+  },
+  "course_modules/Introduction-to-linux/data/bash_scripts.ipynb": {
+    "bash_scripts.html": "b292a39c"
+  },
+  "course_modules/Introduction-to-linux/data/files.ipynb": {
+    "files.html": "d52ed648"
+  },
+  "course_modules/Introduction-to-linux/data/grep.ipynb": {
+    "grep.html": "6ae43fa1"
+  },
+  "course_modules/Introduction-to-linux/data/awk.ipynb": {
+    "awk.html": "cb389215"
+  },
+  "course_modules/Introduction-to-linux/data/index.ipynb": {
+    "index.html": "f468c837"
+  },
+  "course_modules/Introduction-to-linux/data/unix_cheat_sheet.ipynb": {
+    "unix_cheat_sheet.html": "41d5eaa6"
   }
 }

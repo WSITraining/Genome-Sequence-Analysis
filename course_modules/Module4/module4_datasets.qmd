@@ -3,4 +3,4 @@ title: "Datasets"
 format: html
 ---
 
-Datasets are stored [here](course_modules/Module4/data)
+Datasets are stored [here](https://github.com/WSITraining/Genome-Sequence-Analysis/tree/main/course_modules/Module4/data)
