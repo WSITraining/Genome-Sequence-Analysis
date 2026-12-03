@@ -1,0 +1,371 @@
+{
+  "host/venue_connectivity_requirements.qmd": {
+    "venue_connectivity_requirements.html": "4056c44b"
+  },
+  "host/host_readiness_checklist.qmd": {
+    "host_readiness_checklist.html": "cad1c01a"
+  },
+  "Train-the-trainer.qmd": {
+    "Train-the-trainer.html": "ee4417d6"
+  },
+  "instructors.qmd": {
+    "instructors.html": "0cb76d5f"
+  },
+  "template_course.qmd": {
+    "template_course.html": "e7326446"
+  },
+  "hosts.qmd": {
+    "hosts.html": "c26b3508"
+  },
+  "index.qmd": {
+    "index.html": "3d217679"
+  },
+  "welcome.qmd": {
+    "welcome.html": "0f3cca9c"
+  },
+  "course_modules/Module4/module4_platform_guidance.qmd": {
+    "module4_platform_guidance.html": "0afa7387"
+  },
+  "course_modules/Module4/module4_solutions.qmd": {
+    "module4_solutions.html": "8fbc2b60"
+  },
+  "course_modules/Module4/module4_datasets.qmd": {
+    "module4_datasets.html": "1e8ab62e"
+  },
+  "course_modules/Module4/module4_exercises.qmd": {
+    "module4_exercises.html": "ffdf2e3e"
+  },
+  "course_modules/Module4/module4_manual.qmd": {
+    "module4_manual.html": "6e03eb8f"
+  },
+  "course_modules/Module4/module4.qmd": {
+    "module4.html": "d1b29843"
+  },
+  "course_modules/Module4/Notebooks/vcfs.ipynb": {
+    "vcfs.html": "bef3b086"
+  },
+  "course_modules/Module4/Notebooks/sv-calling.ipynb": {
+    "sv-calling.html": "248780d3"
+  },
+  "course_modules/Module4/Notebooks/long-reads.ipynb": {
+    "long-reads.html": "1c44b34b"
+  },
+  "course_modules/Module4/Notebooks/solutions.ipynb": {
+    "solutions.html": "045acf86"
+  },
+  "course_modules/Module4/Notebooks/bedtools.ipynb": {
+    "bedtools.html": "bb1ad989"
+  },
+  "course_modules/Module4/Notebooks/index.ipynb": {
+    "index.html": "f5229acc"
+  },
+  "course_modules/Module4/module4_assessment.qmd": {
+    "module4_assessment.html": "88b54b00"
+  },
+  "course_modules/Module4/module4_instructor_notes.qmd": {
+    "module4_instructor_notes.html": "ba8728fc"
+  },
+  "course_modules/Module3/module3_instructor_notes.qmd": {
+    "module3_instructor_notes.html": "e2c66001"
+  },
+  "course_modules/Module3/module3_assessement_answers.qmd": {
+    "module3_assessement_answers.html": "ff21b107"
+  },
+  "course_modules/Module3/module3_datasets.qmd": {
+    "module3_datasets.html": "55dbe99f"
+  },
+  "course_modules/Module3/module3_exercises.qmd": {
+    "module3_exercises.html": "fc9a7070"
+  },
+  "course_modules/Module3/module3_solutions.qmd": {
+    "module3_solutions.html": "b7689719"
+  },
+  "course_modules/Module3/module3_manual.qmd": {
+    "module3_manual.html": "2c5849bb"
+  },
+  "course_modules/Module3/module3_platform_guidance.qmd": {
+    "module3_platform_guidance.html": "eba5eec8"
+  },
+  "course_modules/Module3/module3_assessment.qmd": {
+    "module3_assessment.html": "3da6a8dd"
+  },
+  "course_modules/Module3/module3.qmd": {
+    "module3.html": "ee3720f9"
+  },
+  "course_modules/Bioinformatics_workflows/AI_in_bioinformatics.qmd": {
+    "AI_in_bioinformatics.html": "9ee51874"
+  },
+  "course_modules/Bioinformatics_workflows/Project1/v2.qmd": {
+    "v2.html": "1cd23de3"
+  },
+  "course_modules/Bioinformatics_workflows/Project1/solutions-discussion.qmd": {
+    "solutions-discussion.html": "a8ef48fc"
+  },
+  "course_modules/Bioinformatics_workflows/Project1/v1.qmd": {
+    "v1.html": "f89915f8"
+  },
+  "course_modules/Bioinformatics_workflows/Project2/v2.qmd": {
+    "v2.html": "60838343"
+  },
+  "course_modules/Bioinformatics_workflows/Project2/solutions-discussion.qmd": {
+    "solutions-discussion.html": "89f4b4f0"
+  },
+  "course_modules/Bioinformatics_workflows/Project2/v1.qmd": {
+    "v1.html": "a7d4d473"
+  },
+  "course_modules/VM_guide/student-guide-computing-environment.qmd": {
+    "student-guide-computing-environment.html": "65bf266a"
+  },
+  "course_modules/VM_guide/Software_list.qmd": {
+    "Software_list.html": "67c90066"
+  },
+  "course_modules/VM_guide/VM_Guide.qmd": {
+    "VM_Guide.html": "dbfff4e3"
+  },
+  "course_modules/Projects/project1/project1.qmd": {
+    "project1.html": "fed6d34c"
+  },
+  "course_modules/Projects/project3/project3.qmd": {
+    "project3.html": "6e5935ab"
+  },
+  "course_modules/Projects/project4/project4.qmd": {
+    "project4.html": "42cab30b"
+  },
+  "course_modules/Projects/project5/project5.qmd": {
+    "project5.html": "79e8f538"
+  },
+  "course_modules/Projects/project2/project2.qmd": {
+    "project2.html": "42dfc4a9"
+  },
+  "course_modules/Module2/module2_instructor_notes.qmd": {
+    "module2_instructor_notes.html": "efdff6bc"
+  },
+  "course_modules/Module2/module2_platform_guidance.qmd": {
+    "module2_platform_guidance.html": "1709f039"
+  },
+  "course_modules/Module2/module2_solutions.qmd": {
+    "module2_solutions.html": "3c540289"
+  },
+  "course_modules/Module2/module2_manual.qmd": {
+    "module2_manual.html": "4be4eea5"
+  },
+  "course_modules/Module2/module2_exercises.qmd": {
+    "module2_exercises.html": "2bbacb9d"
+  },
+  "course_modules/Module2/module2_datasets.qmd": {
+    "module2_datasets.html": "844c7fb4"
+  },
+  "course_modules/Module2/module2_assessment.qmd": {
+    "module2_assessment.html": "65559920"
+  },
+  "course_modules/Module2/module2.qmd": {
+    "module2.html": "30e6bbcf"
+  },
+  "course_modules/Module5/module5_manual.qmd": {
+    "module5_manual.html": "4893cde2"
+  },
+  "course_modules/Module5/module5_exercises.qmd": {
+    "module5_exercises.html": "2cb7c10d"
+  },
+  "course_modules/Module5/module5_solutions.qmd": {
+    "module5_solutions.html": "a37f20a3"
+  },
+  "course_modules/Module5/module5_instructor_notes.qmd": {
+    "module5_instructor_notes.html": "83f96058"
+  },
+  "course_modules/Module5/module5_platform_guidance.qmd": {
+    "module5_platform_guidance.html": "5904e657"
+  },
+  "course_modules/Module5/module5_datasets.qmd": {
+    "module5_datasets.html": "89df2f1c"
+  },
+  "course_modules/Module5/module5_assessment.qmd": {
+    "module5_assessment.html": "e0433a82"
+  },
+  "course_modules/Module5/module5.qmd": {
+    "module5.html": "422fd172"
+  },
+  "course_modules/template_module.qmd": {
+    "template_module.html": "8a28f705"
+  },
+  "course_modules/NGS_Data_Formats_and_QC/practical/Notebooks/contamination.ipynb": {
+    "contamination.html": "6180ee05"
+  },
+  "course_modules/NGS_Data_Formats_and_QC/practical/Notebooks/formats-answers.ipynb": {
+    "formats-answers.html": "c6709b72"
+  },
+  "course_modules/NGS_Data_Formats_and_QC/practical/Notebooks/formats.ipynb": {
+    "formats.html": "fc338507"
+  },
+  "course_modules/NGS_Data_Formats_and_QC/practical/Notebooks/assessment-answers.ipynb": {
+    "assessment-answers.html": "4215b107"
+  },
+  "course_modules/NGS_Data_Formats_and_QC/practical/Notebooks/assessment.ipynb": {
+    "assessment.html": "5b8b4b8e"
+  },
+  "course_modules/NGS_Data_Formats_and_QC/practical/Notebooks/conversion-answers.ipynb": {
+    "conversion-answers.html": "f59403ae"
+  },
+  "course_modules/NGS_Data_Formats_and_QC/practical/Notebooks/index.ipynb": {
+    "index.html": "f7a31fb2"
+  },
+  "course_modules/NGS_Data_Formats_and_QC/practical/Notebooks/contamination-answers.ipynb": {
+    "contamination-answers.html": "b4c4b0e5"
+  },
+  "course_modules/NGS_Data_Formats_and_QC/practical/Notebooks/conversion.ipynb": {
+    "conversion.html": "c04c1090"
+  },
+  "course_modules/NGS_Data_Formats_and_QC/lecture/src/hts-qc.md": {
+    "hts-qc.html": "9dd884a1"
+  },
+  "course_modules/Unix_for_Bioinformatics/Notebooks/advanced_bash.ipynb": {
+    "advanced_bash.html": "5591eae4"
+  },
+  "course_modules/Unix_for_Bioinformatics/Notebooks/Answers.ipynb": {
+    "Answers.html": "c9fd3d9c"
+  },
+  "course_modules/Unix_for_Bioinformatics/Notebooks/basic.ipynb": {
+    "basic.html": "935e2d77"
+  },
+  "course_modules/Unix_for_Bioinformatics/Notebooks/bash_scripts.ipynb": {
+    "bash_scripts.html": "ce15fe0b"
+  },
+  "course_modules/Unix_for_Bioinformatics/Notebooks/files.ipynb": {
+    "files.html": "93971432"
+  },
+  "course_modules/Unix_for_Bioinformatics/Notebooks/grep.ipynb": {
+    "grep.html": "642aafc8"
+  },
+  "course_modules/Unix_for_Bioinformatics/Notebooks/awk.ipynb": {
+    "awk.html": "b30ab084"
+  },
+  "course_modules/Unix_for_Bioinformatics/Notebooks/index.ipynb": {
+    "index.html": "71adbc5e"
+  },
+  "course_modules/Unix_for_Bioinformatics/Notebooks/unix_cheat_sheet.ipynb": {
+    "unix_cheat_sheet.html": "489e6300"
+  },
+  "course_modules/Introduction-to-linux/module0_manual.qmd": {
+    "module0_manual.html": "d9798108"
+  },
+  "course_modules/Introduction-to-linux/module0_datasets.qmd": {
+    "module0_datasets.html": "e984a344"
+  },
+  "course_modules/Introduction-to-linux/module0_platform_guidance.qmd": {
+    "module0_platform_guidance.html": "65ac1579"
+  },
+  "course_modules/Introduction-to-linux/module0_solutions.qmd": {
+    "module0_solutions.html": "fa3255b6"
+  },
+  "course_modules/Introduction-to-linux/module0_instructor_notes.qmd": {
+    "module0_instructor_notes.html": "c47a149b"
+  },
+  "course_modules/Introduction-to-linux/module0_assessment.qmd": {
+    "module0_assessment.html": "b492367f"
+  },
+  "course_modules/Introduction-to-linux/module0_exercises.qmd": {
+    "module0_exercises.html": "494bc86a"
+  },
+  "course_modules/Introduction-to-linux/module0.qmd": {
+    "module0.html": "66c294ea"
+  },
+  "course_modules/Glossary/glossary.qmd": {
+    "glossary.html": "437fd369"
+  },
+  "course_modules/Train-the-trainer/training_design.qmd": {
+    "training_design.html": "9fd9f7f4"
+  },
+  "course_modules/Train-the-trainer/strategies.qmd": {
+    "strategies.html": "e2386de6"
+  },
+  "course_modules/Train-the-trainer/elements.qmd": {
+    "elements.html": "4376388f"
+  },
+  "course_modules/Train-the-trainer/introduction.qmd": {
+    "introduction.html": "6a8493ad"
+  },
+  "course_modules/Train-the-trainer/course-design.qmd": {
+    "course-design.html": "b400383b"
+  },
+  "course_modules/Train-the-trainer/teach-as-you-go.qmd": {
+    "teach-as-you-go.html": "b462170e"
+  },
+  "course_modules/Module7/module7_instructor_notes.qmd": {
+    "module7_instructor_notes.html": "8883edaf"
+  },
+  "course_modules/Module7/module7_manual.qmd": {
+    "module7_manual.html": "b1f73058"
+  },
+  "course_modules/Module7/module7_datasets.qmd": {
+    "module7_datasets.html": "8d120f97"
+  },
+  "course_modules/Module7/module7_platform_guidance.qmd": {
+    "module7_platform_guidance.html": "8adeeeb0"
+  },
+  "course_modules/Module7/module7_exercises.qmd": {
+    "module7_exercises.html": "9c23856a"
+  },
+  "course_modules/Module7/module7_assessment.qmd": {
+    "module7_assessment.html": "bcc5fdb8"
+  },
+  "course_modules/Module7/module7_solutions.qmd": {
+    "module7_solutions.html": "cb1935a1"
+  },
+  "course_modules/Module7/module7.qmd": {
+    "module7.html": "b95048f5"
+  },
+  "course_modules/Module6/module6_platform_guidance.qmd": {
+    "module6_platform_guidance.html": "3d6aa64b"
+  },
+  "course_modules/Module6/module6_instructor_notes.qmd": {
+    "module6_instructor_notes.html": "48d7e868"
+  },
+  "course_modules/Module6/module6_solutions.qmd": {
+    "module6_solutions.html": "a112c5a6"
+  },
+  "course_modules/Module6/module6_datasets.qmd": {
+    "module6_datasets.html": "ae77f2cc"
+  },
+  "course_modules/Module6/module6_exercises.qmd": {
+    "module6_exercises.html": "1570c2ac"
+  },
+  "course_modules/Module6/module6_assessment.qmd": {
+    "module6_assessment.html": "7d0c399e"
+  },
+  "course_modules/Module6/module6.qmd": {
+    "module6.html": "4e112bca"
+  },
+  "course_modules/Module6/module6_manual.qmd": {
+    "module6_manual.html": "2ec134b3"
+  },
+  "course_modules/Module1/module1_exercises.qmd": {
+    "module1_exercises.html": "0292af0b"
+  },
+  "course_modules/Module1/module1_solutions.qmd": {
+    "module1_solutions.html": "d208d18f"
+  },
+  "course_modules/Module1/module1_datasets.qmd": {
+    "module1_datasets.html": "4ad5cc13"
+  },
+  "course_modules/Module1/module1_manual.qmd": {
+    "module1_manual.html": "87437477"
+  },
+  "course_modules/Module1/module1_assessment.qmd": {
+    "module1_assessment.html": "230d9e11"
+  },
+  "course_modules/Module1/module1.qmd": {
+    "module1.html": "5143c65e"
+  },
+  "course_modules/Module1/module1_instructor_notes.qmd": {
+    "module1_instructor_notes.html": "4157e1d5"
+  },
+  "course_modules/Module1/module1_platform_guidance.qmd": {
+    "module1_platform_guidance.html": "75e47908"
+  },
+  "meet the team.qmd": {
+    "meet the team.html": "147e05b6"
+  },
+  "participants.qmd": {
+    "participants.html": "a3c0c9aa"
+  }
+}

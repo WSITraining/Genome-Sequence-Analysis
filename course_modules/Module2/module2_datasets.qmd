@@ -2,3 +2,5 @@
 title: "Datasets"
 format: html
 ---
+
+Datasets are stored [here](course_modules/Module2/data).

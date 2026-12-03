@@ -42,16 +42,17 @@ Free, standardised course materials — from your first Linux command to assembl
 ## Course modules
 
 ::: module-list
--   [Introduction to Linux](course_modules/Introduction-to-linux/module0.qmd)
--   [File formats and QC](course_modules/Module1/module1.qmd)
--   [Read alignment](course_modules/Module2/module2.qmd)
--   [Variant calling](course_modules/Module3/module3.qmd)
--   [Structural variation calling](course_modules/Module4/module4.qmd)
--   [Genome assembly](course_modules/Module5/module5.qmd)
+- [Introduction to Linux](course_modules/Introduction-to-linux/module0.qmd)
+- [File formats and QC](course_modules/Module1/module1.qmd)
+- [Read alignment](course_modules/Module2/module2.qmd)
+- [Variant calling](course_modules/Module3/module3.qmd)
+- [Structural variation calling](course_modules/Module4/module4.qmd)
+- [Genome assembly](course_modules/Module5/module5.qmd)
+- [Projects](course_modules/Projects)
 :::
 
 ## About these materials
 
--   All materials are written in Markdown (`.qmd`), except recorded lectures.
--   There are no slides on this website — each module explains how to generate slides from its Markdown.
--   New to the terminology? See the [Glossary](course_modules/Glossary/glossary.qmd).
+- All materials are written in Markdown (`.qmd`), except recorded lectures.
+- There are no slides on this website — you should be able to generate slides from the manuals.
+- New to the terminology? See the [Glossary](course_modules/Glossary/glossary.qmd).
